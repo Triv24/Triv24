@@ -3,12 +3,6 @@
       🌱 I’m currently Building **Agentic AI Workflows** that solve real world Problems
       💡 I'm also exploring and building projects in the fields of Data Science and Machine Learning
 
-# My Resume :
-
-<a href="https://drive.google.com/file/d/1DWFPkvEqUzysY_YGYUYAoKfVCCBtTGWq/view?usp=sharing">
-      <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/901188f4-411e-4baf-8c81-8d39ec4efa3f" />
-</a>
-
 # Project Links :
 
 ## **1. InterVue : AI Interviewer**
